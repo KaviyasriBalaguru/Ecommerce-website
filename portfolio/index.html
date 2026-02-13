@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Fresher portfolio website showcasing skills, projects, and contact details."
+    />
+    <title>Portfolio | Home</title>
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <script defer src="./assets/js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Primary">
+        <a class="brand" href="./index.html" aria-label="Go to Home">
+          <span class="brand__mark" aria-hidden="true">◆</span>
+          <span class="brand__text">KAVIYASRI</span>
+        </a>
+
+        <button
+          class="nav__toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          data-nav-toggle
+        >
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+        </button>
+
+        <div class="nav__links" data-nav-links>
+          <a class="nav__link" href="./index.html" aria-current="page">Home</a>
+          <a class="nav__link" href="./about.html">About</a>
+          <a class="nav__link" href="./projects.html">Projects</a>
+          <a class="nav__link" href="./contact.html">Contact</a>
+        </div>
+
+        <button
+          class="btn btn--ghost nav__theme"
+          type="button"
+          data-theme-toggle
+          aria-label="Toggle theme"
+          title="Toggle theme"
+        >
+          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-text">Theme</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <p class="chip">Fresher • Open to opportunities</p>
+            <h1 class="hero__title">
+              Hi, I’m <span class="accent">Kaviyasri</span> — a
+              <span class="accent">Front‑End Developer</span>.
+            </h1>
+            <p class="hero__subtitle">
+              I build clean, responsive web interfaces using HTML, CSS, and
+              JavaScript. This portfolio highlights my skills, projects, and how
+              to reach me.
+            </p>
+
+            <div class="hero__cta">
+              <a class="btn" href="./projects.html">View Projects</a>
+              <a class="btn btn--ghost" href="./contact.html">Contact Me</a>
+            </div>
+
+            <div class="hero__stats" aria-label="Quick stats">
+              <div class="stat">
+                <div class="stat__num">2</div>
+                <div class="stat__label">Projects</div>
+              </div>
+              <div class="stat">
+                <div class="stat__num">5+</div>
+                <div class="stat__label">Skills</div>
+              </div>
+              <div class="stat">
+                <div class="stat__num">100%</div>
+                <div class="stat__label">Learning mindset</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__card" role="img" aria-label="Profile card">
+            <div class="profile">
+              <div class="profile__avatar" aria-hidden="true">Details</div>
+              <div class="profile__meta">
+                <div class="profile__name">Kaviyasri B</div>
+                <div class="profile__role">Fresher • Web Developer</div>
+              </div>
+              <div class="profile__list">
+                <div class="profile__item">
+                  <span class="muted">Location</span>
+                  <span>Chennai, India</span>
+                </div>
+                <div class="profile__item">
+                  <span class="muted">Email</span>
+                  <a class="link" href="mailto:you@example.com">srikaviya30@gmail.com</a>
+                </div>
+                <div class="profile__item">
+                  <span class="muted">GitHub</span>
+                  <a class="link" href="https://github.com/KaviyasriBalaguru" data-external="github">github.com/Kaviyasri</a>
+                </div>
+              </div>
+              <!-- <p class="profile__note muted">
+                Tip: Replace placeholders (name/email/links) with your details.
+              </p> -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2>Skills snapshot</h2>
+            <p class="muted">
+              A quick overview of what I’m comfortable with as a fresher.
+            </p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <h3>Front-end</h3>
+              <ul class="list">
+                <li>HTML5 semantic structure</li>
+                <li>CSS (Flexbox, Grid, responsive)</li>
+                <li>JavaScript</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Tools</h3>
+              <ul class="list">
+                <li>Git & GitHub basics</li>
+                <li>VS Code / Cursor</li>
+                <!-- <li>Chrome DevTools</li> -->
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Strengths</h3>
+              <ul class="list">
+                <li>Communication</li>
+                <li>Consistency</li>
+                <li>Problem solving</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <!-- <div>
+          <div class="footer__brand">Kaviyasri</div>
+          <p class="muted">
+            Fresher portfolio built with HTML, CSS, and JavaScript.
+          </p>
+        </div> -->
+        <div class="footer__links">
+          <a class="footer__link" href="./about.html">About</a>
+          <a class="footer__link" href="./projects.html">Projects</a>
+          <a class="footer__link" href="./contact.html">Contact</a>
+        </div>
+        <div class="footer__copy muted">
+          <span>© <span data-year></span> Kaviyasri</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
+

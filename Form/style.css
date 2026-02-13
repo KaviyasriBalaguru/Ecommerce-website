@@ -1,0 +1,130 @@
+body{
+    margin:0;
+    padding:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    /* background-color:#f2f2f2; */
+}
+
+
+form{
+    position:relative;
+    width:90%;
+    max-width:400px; 
+    height:auto; 
+    padding:20px;
+    border-radius:20px;
+    color:rgb(0, 0, 0);
+
+    /* Background Image */
+    background-image: url("image.png");  /* unga image path */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+    box-shadow:2px 3px 8px rgba(0,0,0,0.4);
+
+    /* Slight transparent overlay effect */
+    background-color: rgba(150, 131, 131, 0.7);
+    background-blend-mode: lighten;
+}
+
+.int{
+    margin:8px 30px;
+    padding:8px;
+    border-radius:10px;
+    border:none;
+    box-shadow:2px 3px 8px rgba(0,0,0,0.2);
+    width: 80%;
+}
+
+button{
+    margin:15px 30px;
+    padding:8px;
+    border:none;
+    border-radius:5px;
+    background-color:rgba(62, 103, 39, 0.859);
+    color:white;
+    cursor:pointer;
+    width:100px;
+}
+
+button:hover{
+    background-color:rgba(101, 174, 92, 0.848);
+}
+
+.head{
+    margin-left:30px;
+    font-weight:bold;
+    margin-top:5px;
+}
+#male{
+    margin-left:30px;
+}
+#female{
+    margin-left:30px;
+}
+#other{
+    margin-left:30px;
+}
+.rad{
+    font-weight:bold;
+    margin-left:30px;
+}
+.reason{
+   
+    padding:8px;
+    box-shadow:2px 3px 8px rgba(0,0,0,0.2);
+     border-radius:10px;
+     text-align: center;
+    margin-top:10px;
+}
+#msg{
+    margin-top:5px;
+}
+a{
+    text-decoration:none;
+    color: rgb(255, 255, 255);
+}
+.ot {
+    background-color: rgb(87, 195, 87);
+    height: 200px;
+    width:450px;
+    display: flex;
+    align-items: center;        /* vertical center */
+    justify-content: center;    /* horizontal center */
+    margin: 50px auto;
+    border-radius:30px;
+    color:white;
+    font-size:25px;
+    box-shadow:2px 3px 8px rgba(12, 224, 93, 0.886);
+}
+
+
+
+@media (max-width: 768px){
+
+    form{
+        width:95%;
+        padding:15px;
+    }
+
+    .int{
+        width:85%;
+    }
+
+    .reason{
+        width:85%;
+    }
+
+    button{
+        width:120px;
+    }
+
+}

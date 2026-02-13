@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 style="text-align:center;">Your Cart</h1>
+
+<div id="cartItems" style="width:70%; margin:auto;"></div>
+
+<h2 id="total" style="text-align:center;"></h2>
+
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let container = document.getElementById("cartItems");
+let totalPrice = 0;
+
+function displayCart(){
+
+    container.innerHTML = "";
+    totalPrice = 0;
+
+    if(cart.length === 0){
+        container.innerHTML = "<h3 style='text-align:center;'>Cart is empty</h3>";
+        document.getElementById("total").innerText = "";
+        return;
+    }
+
+    cart.forEach((item,index)=>{
+        totalPrice += item.price * item.quantity;
+
+        container.innerHTML += `
+            <div style="background:#f2f2f2; padding:15px; margin:10px 0; border-radius:8px;">
+                <h3>${item.name}</h3>
+                <p>Price: ₹${item.price}</p>
+                <p>Quantity: ${item.quantity}</p>
+                <p><strong>Subtotal: ₹${item.price * item.quantity}</strong></p>
+                <button onclick="removeItem(${index})">Remove</button>
+            </div>
+        `;
+    });
+
+    document.getElementById("total").innerHTML = `
+        <h2 style="text-align:center;">Total: ₹${totalPrice}</h2>
+        <div style="text-align:center; margin-top:20px;">
+            <button onclick="buyItems()" style="padding:12px 30px; font-size:16px;">
+                Buy Items
+            </button>
+        </div>
+    `;
+}
+
+function removeItem(index){
+    cart.splice(index,1);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    displayCart();
+}
+
+function buyItems(){
+    if(cart.length === 0){
+        alert("Cart is empty!");
+        return;
+    }
+
+    alert("Order placed successfully! 🎉");
+
+    localStorage.removeItem("cart");
+    cart = [];
+    displayCart();
+}
+
+displayCart();
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="About me page for fresher portfolio." />
+    <title>Portfolio | About</title>
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <script defer src="./assets/js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Primary">
+        <a class="brand" href="./index.html" aria-label="Go to Home">
+          <span class="brand__mark" aria-hidden="true">◆</span>
+          <span class="brand__text">KAVIYASRI</span>
+        </a>
+
+        <button
+          class="nav__toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          data-nav-toggle
+        >
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+        </button>
+
+        <div class="nav__links" data-nav-links>
+          <a class="nav__link" href="./index.html">Home</a>
+          <a class="nav__link" href="./about.html" aria-current="page">About</a>
+          <a class="nav__link" href="./projects.html">Projects</a>
+          <a class="nav__link" href="./contact.html">Contact</a>
+        </div>
+
+        <button
+          class="btn btn--ghost nav__theme"
+          type="button"
+          data-theme-toggle
+          aria-label="Toggle theme"
+          title="Toggle theme"
+        >
+          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-text">Theme</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <p class="chip">About</p>
+          <h1>Who I am</h1>
+          <p class="muted">
+           Creative Web Developer skilled in developing modern, responsive, and efficient web solutions.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container two-col">
+          <div>
+            <h2>Bio</h2>
+            <p>
+              I’m <strong>Kaviyasri B</strong>, a fresher Web developer focused on
+              building clean and responsive websites. I enjoy turning designs
+              into real interfaces and learning modern best practices.
+            </p>
+            <p>
+              I’m currently improving my JavaScript fundamentals, working on
+              small projects, and learning how to write maintainable UI code.
+            </p>
+
+            <div class="callout">
+              <h3>What I’m looking for</h3>
+              <p class="muted">
+                Internship / entry-level role where I can learn, contribute, and
+                grow with real-world projects.
+              </p>
+            </div>
+          </div>
+
+          <aside class="sidebar">
+            <h2>Highlights</h2>
+            <ul class="list">
+              <li><strong>Education</strong>: B.E (Electronics and Communication Engineering)</li>
+              <li><strong>Strength</strong>: Consistent learner</li>
+              <li><strong>Focus</strong>: Front-end UI + accessibility</li>
+            </ul>
+
+            <h2>Skills</h2>
+            <div class="tags" aria-label="Skills list">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Responsive UI</span>
+              <span class="tag">JavaScript</span>
+              <!-- <span class="tag">Git</span> -->
+              <span class="tag">Problem Solving</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section__head">
+            <h2>Timeline</h2>
+            <p class="muted">A simple way to show progress, even as a fresher.</p>
+          </div>
+
+          <ol class="timeline">
+            <li class="timeline__item">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__content">
+                <div class="timeline__title">Learning fundamentals</div>
+                <div class="muted">HTML, CSS, JavaScript basics</div>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__content">
+                <div class="timeline__title">Building projects</div>
+                <div class="muted">E-Commmerce websites, Bloogging Website, Responsive Forms</div>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__content">
+                <div class="timeline__title">Applying & improving</div>
+                <div class="muted">Portfolio, interview prep, real-world UI</div>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <!-- <div>
+          <div class="footer__brand">Kaviyasri</div>
+          <p class="muted">Built with HTML, CSS, and JavaScript.</p>
+        </div> -->
+        <div class="footer__links">
+          <a class="footer__link" href="./index.html">Home</a>
+          <a class="footer__link" href="./projects.html">Projects</a>
+          <a class="footer__link" href="./contact.html">Contact</a>
+          
+        </div>
+        <div class="footer__copy muted">
+          <span>© <span data-year></span> YourName</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
+

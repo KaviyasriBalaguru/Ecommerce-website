@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Easy Order</h1>
+        <div class="cart">
+    <a href="cart.html" style="color:white; text-decoration:none;">
+        Cart <span id="cartCount"></span>
+    </a>
+</div>
+    </header>
+
+    <div class="product-container">
+        <div class="product-image">
+          <img src="image1.png" alt="Product"> 
+        </div>
+
+        <div class="product-details">
+          <h2>Samsung</h2>
+          <h3 class="price">Rs.13999 Only</h3>
+          <p class="description">The largest phone specs database with detailed tech specs and comparisons.</p>
+          <label>Quantity:</label>
+          <input type="number" class="quantity" value="0" min="1">
+          <button onclick="addToCart('Samsung', 13999)">Add to cart</button>
+        </div>
+
+           <div class="product-image">
+          <img src="image2.png" alt="Product"> 
+        </div>
+
+        <div class="product-details">
+          <h2>Headphone</h2>
+          <h3 class="price">Rs.1300 Only</h3>
+          <p class="description">Headset having long battery life to avoid frequent charging. </p>
+          <label>Quantity:</label>
+          <input type="number" class="quantity" value="0" min="1">
+          <button onclick="addToCart('Headphone', 1300)">Add to cart</button>
+        </div>
+
+    </div>
+
+
+        <div class="product-container">
+        <div class="product-image">
+          <img src="image3.png" alt="Product"> 
+        </div>
+
+        <div class="product-details">
+          <h2>Bluetooth Neckband</h2>
+          <h3 class="price">Rs.2000 Only</h3>
+          <p class="description">Features hybrid active noise cancellation and supports 360-degree spatial audio.</p>
+          <label>Quantity:</label>
+          <input type="number" class="quantity" value="0" min="1">
+          <button onclick="addToCart('Bluetooth Neckband', 2000)">Add to cart</button>
+        </div>
+
+           <div class="product-image">
+          <img src="image4.png" alt="Product"> 
+        </div>
+
+        <div class="product-details">
+          <h2>Airpods</h2>
+          <h3 class="price">Rs.3500 Only</h3>
+          <p class="description">Life seems like a music video when I put my AirPods on.</p>
+          <label>Quantity:</label>
+          <input type="number" class="quantity" value="0" min="1">
+          <button onclick="addToCart('Airpods', 3500)">Add to cart</button>
+        </div>
+
+    </div> 
+           <div class="product-container">
+        <div class="product-image">
+          <img src="image5.png" alt="Product"> 
+        </div>
+
+        <div class="product-details">
+          <h2>Airpods skin</h2>
+          <h3 class="price">Rs.500 Only</h3>
+          <p class="description">Protect the Airpods from scartch</p>
+          <label>Quantity:</label>
+          <input type="number" class="quantity" value="0" min="1">
+          <button onclick="addToCart('Airpods skin', 500)">Add to cart</button>
+        </div>
+
+           <div class="product-image">
+          <img src="image6.png" alt="Product"> 
+        </div>
+
+        <div class="product-details">
+          <h2>HP Laptop</h2>
+          <h3 class="price">Rs.60577 Only</h3>
+          <p class="description">High performance laptop</p>
+          <label>Quantity:</label>
+          <input type="number" class="quantity" value="0" min="1">
+          <button onclick="addToCart('Hp Laptop', 60577)">Add to cart</button>
+        </div>
+
+    </div>
+
+           <div class="product-container">
+        <div class="product-image">
+          <img src="image7.png" alt="Product"> 
+        </div>
+
+        <div class="product-details">
+          <h2>Samsung Tablet</h2>
+          <h3 class="price">Rs.21,999 Only</h3>
+          <p class="description">Give a good experience than Mobile Phne</p>
+          <label>Quantity:</label>
+          <input type="number" class="quantity" value="0" min="1">
+          <button onclick="addToCart('Samsung Tablet', 21999)">Add to cart</button>
+        </div>
+
+           <div class="product-image">
+          <img src="image8.png" alt="Product"> 
+        </div>
+
+        <div class="product-details">
+          <h2>Smart Watch</h2>
+          <h3 class="price">Rs.17999 Only</h3>
+          <p class="description">Known for its sleek design and premium feel.</p>
+          <label>Quantity:</label>
+          <input type="number" class="quantity" value="0" min="1">
+          <button onclick="addToCart('Smart Watch', 17999)">Add to cart</button>
+        </div>
+
+    </div>
+
+    <script>
+    let count = 0;
+
+    function addToCart(productName, price){
+
+    let qtyInput = event.target.parentElement.querySelector(".quantity");
+    let qty = parseInt(qtyInput.value);
+
+    if(!qty || qty < 1){
+        alert("Please select quantity");
+        return;
+    }
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    cart.push({
+        name: productName,
+        price: price,
+        quantity: qty
+    });
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    alert("Product added to cart!");
+}
+
+</script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Store</h1>
+        <div class="cart">Cart 🛒 <span id="cartCount">0</span></div>
+    </header>
+
+    <div class="product-container">
+
+        <div class="product-image">
+            <img src="image0.png" alt="Product">
+        </div>
+
+        <div class="product-details">
+            <h2>Violet Frock</h2>
+            <p class="price">₹1999</p>
+            <p class="description">
+                Elegant design crafted for comfort and style.
+            </p>
+
+            <label>Quantity:</label>
+            <input type="number" id="quantity" value="0" min="1">
+
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+          <div class="product-image">
+            <img src="image1.png" alt="Product">
+        </div>
+
+        <div class="product-details">
+            <h2>Skybluefull Frock</h2>
+            <p class="price">₹2599</p>
+            <p class="description">
+                Stylish, comfortable, and made for every occasion.
+            </p>
+
+            <label>Quantity:</label>
+            <input type="number" id="quantity" value="1" min="1">
+
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+
+    </div>
+
+    
+    <div class="product-container">
+
+        <div class="product-image">
+            <img src="image2.png" alt="Product">
+        </div>
+
+        <div class="product-details">
+            <h2>Transparent Net Frock</h2>
+            <p class="price">₹3999</p>
+            <p class="description">
+               Perfect blend of fashion and everyday comfort.
+            </p>
+
+            <label>Quantity:</label>
+            <input type="number" id="quantity" value="1" min="1">
+
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+          <div class="product-image">
+            <img src="image3.png" alt="Product">
+        </div>
+
+        <div class="product-details">
+            <h2>PinkNet Frock</h2>
+            <p class="price">₹5999</p>
+            <p class="description">
+               Trendy look with premium quality fabric.
+            </p>
+
+            <label>Quantity:</label>
+            <input type="number" id="quantity" value="1" min="1">
+
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+
+    </div>
+
+
+        <div class="product-container">
+
+        <div class="product-image">
+            <img src="image4.png" alt="Product">
+        </div>
+
+        <div class="product-details">
+            <h2>Red Wedding Frock</h2>
+            <p class="price">₹3299</p>
+            <p class="description">
+                Comfort meets fashion in every stitch.
+            </p>
+
+            <label>Quantity:</label>
+            <input type="number" id="quantity" value="1" min="1">
+
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+          <div class="product-image">
+            <img src="image5.png" alt="Product">
+        </div>
+
+        <div class="product-details">
+            <h2>Ball Gown</h2>
+            <p class="price">₹4599</p>
+            <p class="description">
+               Designed to make you feel confident and beautiful 
+            </p>
+
+            <label>Quantity:</label>
+            <input type="number" id="quantity" value="1" min="1">
+
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+
+    </div>
+
+
+        <div class="product-container">
+
+        <div class="product-image">
+            <img src="image6.png" alt="Product">
+        </div>
+
+        <div class="product-details">
+            <h2>Wedding frock</h2>
+            <p class="price">₹2789</p>
+            <p class="description">
+              Shine bright with this stunning party outfit.  
+            </p>
+
+            <label>Quantity:</label>
+            <input type="number" id="quantity" value="1" min="1">
+
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+          <div class="product-image">
+            <img src="image7.png" alt="Product">
+        </div>
+
+        <div class="product-details">
+            <h2>Elegant Frock</h2>
+            <p class="price">₹7999</p>
+            <p class="description">
+               Designed to turn heads wherever you go.
+            </p>
+
+            <label>Quantity:</label>
+            <input type="number" id="quantity" value="1" min="1">
+
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+
+    </div>
+    
+
+<script>
+    let count = 0;
+
+    function addToCart(){
+        let qty = document.getElementById("quantity").value;
+        count += parseInt(qty);
+        document.getElementById("cartCount").innerText = count;
+        alert("Product added to cart!");
+    }
+</script>
+
+</body>
+</html>

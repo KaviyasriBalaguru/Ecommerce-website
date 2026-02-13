@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact page for fresher portfolio." />
+    <title>Portfolio | Contact</title>
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <script defer src="./assets/js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Primary">
+        <a class="brand" href="./index.html" aria-label="Go to Home">
+          <span class="brand__mark" aria-hidden="true">◆</span>
+          <span class="brand__text">KAVIYASRI</span>
+        </a>
+
+        <button
+          class="nav__toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          data-nav-toggle
+        >
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+        </button>
+
+        <div class="nav__links" data-nav-links>
+          <a class="nav__link" href="./index.html">Home</a>
+          <a class="nav__link" href="./about.html">About</a>
+          <a class="nav__link" href="./projects.html">Projects</a>
+          <a class="nav__link" href="./contact.html" aria-current="page"
+            >Contact</a
+          >
+        </div>
+
+        <button
+          class="btn btn--ghost nav__theme"
+          type="button"
+          data-theme-toggle
+          aria-label="Toggle theme"
+          title="Toggle theme"
+        >
+          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-text">Theme</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <p class="chip">Contact</p>
+          <h1>Let’s connect</h1>
+          <p class="muted">
+            Use the form below or reach out via email/links.
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container two-col">
+          <div>
+            <h2>Message me</h2>
+            <form class="form" data-contact-form novalidate>
+              <div class="form__row">
+                <label class="field">
+                  <span class="field__label">Full name</span>
+                  <input
+                    class="input"
+                    name="name"
+                    type="text"
+                    autocomplete="name"
+                    placeholder="Your full name"
+                    required
+                  />
+                  <span class="field__error" data-error-for="name"></span>
+                </label>
+              </div>
+
+              <div class="form__row">
+                <label class="field">
+                  <span class="field__label">Email</span>
+                  <input
+                    class="input"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    placeholder="you@example.com"
+                    required
+                  />
+                  <span class="field__error" data-error-for="email"></span>
+                </label>
+              </div>
+
+              <div class="form__row">
+                <label class="field">
+                  <span class="field__label">Message</span>
+                  <textarea
+                    class="textarea"
+                    name="message"
+                    rows="5"
+                    placeholder="Write a short message…"
+                    required
+                  ></textarea>
+                  <span class="field__error" data-error-for="message"></span>
+                </label>
+              </div>
+
+              <div class="form__actions">
+                <button class="btn" type="submit">Send message</button>
+                <button class="btn btn--ghost" type="reset">Reset</button>
+              </div>
+
+              <div class="form__status" role="status" aria-live="polite" data-form-status></div>
+            </form>
+          </div>
+
+          <aside class="sidebar">
+            <h2>Details</h2>
+            <ul class="list">
+              <li>
+                <strong>Email</strong>:
+                <a class="link" href="mailto:you@example.com">srikaviya30@gmail.com</a>
+              </li>
+              <li><strong>Phone</strong>: +91 78068 03776</li>
+              <li><strong>Location</strong>: Chennai, India</li>
+            </ul>
+
+            <h2>Links</h2>
+            <div class="stack">
+              <a class="btn btn--ghost btn--block" href="https://github.com/KaviyasriBalaguru" data-external="github"
+                >GitHub</a
+              >
+              <a class="btn btn--ghost btn--block" href="https:www.linkedin.com/in/kaviyasri-balaguru" data-external="linkedin"
+                >LinkedIn</a
+              >
+              <a class="btn btn--ghost btn--block" href="B.Kaviyasri Resume.pdf" data-external="resume"
+                >Resume</a
+              >
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <!-- <div>
+          <div class="footer__brand">Kaviyasri</div>
+          <p class="muted">Built with HTML, CSS, and JavaScript.</p>
+        </div> -->
+        <div class="footer__links">
+          <a class="footer__link" href="./index.html">Home</a>
+          <a class="footer__link" href="./about.html">About</a>
+          <a class="footer__link" href="./projects.html">Projects</a>
+        </div>
+        <div class="footer__copy muted">
+          <span>© <span data-year></span> Kaviyasri</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
+

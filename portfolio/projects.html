@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Projects page for fresher portfolio with project cards."
+    />
+    <title>Portfolio | Projects</title>
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <script defer src="./assets/js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Primary">
+        <a class="brand" href="./index.html" aria-label="Go to Home">
+          <span class="brand__mark" aria-hidden="true">◆</span>
+          <span class="brand__text">KAVIYASRI</span>
+        </a>
+
+        <button
+          class="nav__toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          data-nav-toggle
+        >
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+        </button>
+
+        <div class="nav__links" data-nav-links>
+          <a class="nav__link" href="./index.html">Home</a>
+          <a class="nav__link" href="./about.html">About</a>
+          <a class="nav__link" href="./projects.html" aria-current="page"
+            >Projects</a
+          >
+          <a class="nav__link" href="./contact.html">Contact</a>
+        </div>
+
+        <button
+          class="btn btn--ghost nav__theme"
+          type="button"
+          data-theme-toggle
+          aria-label="Toggle theme"
+          title="Toggle theme"
+        >
+          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-text">Theme</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <p class="chip">Projects</p>
+          <h1>Things I’ve built</h1>
+          <p class="muted">
+            Built responsive and user-friendly web applications using modern web technologies with a focus on performance and scalability.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="toolbar">
+            <label class="field">
+              <span class="field__label">Filter</span>
+              <select class="select" data-project-filter>
+                <option value="all">All</option>
+                <option value="html-css">HTML/CSS</option>
+                <option value="javascript">JavaScript</option>
+              </select>
+            </label>
+            <div class="muted small" aria-live="polite" data-project-count></div>
+          </div>
+
+          <div class="project-grid" data-project-grid>
+            <article class="project" data-tags="html-css">
+              <div class="project__top">
+                <h2 class="project__title">Responsive E-Commerce website</h2>
+                <span class="badge">JavaScript</span>
+              </div>
+              <p class="muted">
+                A clean landing page with modern layout, animations, and
+                responsive design.
+              </p>
+              <ul class="project__meta">
+                <li>Flexbox + Grid</li>
+                <li>Mobile-first</li>
+                <li>Accessible structure</li>
+              </ul>
+              <div class="project__actions">
+                <a class="btn btn--sm" href="#" data-external="project-1-demo"
+                  >Live Demo</a
+                >
+                <a class="btn btn--ghost btn--sm" href="#" data-external="project-1-code"
+                  >Source</a
+                >
+              </div>
+            </article>
+
+            <article class="project" data-tags="javascript">
+              <div class="project__top">
+                <h2 class="project__title">Blogging Website</h2>
+                <span class="badge">JavaScript</span>
+              </div>
+              <p class="muted">
+                Developed a full-featured blogging platform with CRUD operations, category management, search functionality.
+              </p>
+              <ul class="project__meta">
+                <li>DOM manipulation</li>
+                <li>Persistent storage</li>
+                <li>Keyboard friendly</li>
+              </ul>
+              <div class="project__actions">
+                <a class="btn btn--sm" href="#" data-external="project-2-demo"
+                  >Live Demo</a
+                >
+                <a class="btn btn--ghost btn--sm" href="#" data-external="project-2-code"
+                  >Source</a
+                >
+              </div>
+            </article>
+
+            <article class="project" data-tags="javascript">
+              <div class="project__top">
+                <h2 class="project__title">Contact Form</h2>
+                <span class="badge">HTML/CSS</span>
+              </div>
+              <p class="muted">
+                Built a responsive form with HTML and CSS.
+              </p>
+              <ul class="project__meta">
+                <li>HTML</li>
+                <li>Responsive Design</li>
+                <li>Clean UI states</li>
+              </ul>
+              <div class="project__actions">
+                <a class="btn btn--sm" href="#" data-external="project-3-demo"
+                  >Live Demo</a
+                >
+                <a class="btn btn--ghost btn--sm" href="#" data-external="project-3-code"
+                  >Source</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <!-- <div>
+          <div class="footer__brand">YourName</div>
+          <p class="muted">Built with HTML, CSS, and JavaScript.</p>
+        </div> -->
+        <div class="footer__links">
+          <a class="footer__link" href="./index.html">Home</a>
+          <a class="footer__link" href="./about.html">About</a>
+          <a class="footer__link" href="./contact.html">Contact</a>
+        </div>
+        <div class="footer__copy muted">
+          <span>© <span data-year></span> Kaviyasri</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
+
